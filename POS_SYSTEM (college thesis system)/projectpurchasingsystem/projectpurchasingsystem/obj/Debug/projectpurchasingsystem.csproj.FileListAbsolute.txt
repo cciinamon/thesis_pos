@@ -1,0 +1,101 @@
+c:\users\ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\projectpurchasingsystem.exe.config
+c:\users\ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\projectpurchasingsystem.exe
+c:\users\ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\projectpurchasingsystem.pdb
+c:\users\ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.Form1.resources
+c:\users\ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.Properties.Resources.resources
+c:\users\ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.csproj.GenerateResource.Cache
+c:\users\ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.exe
+c:\users\ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.pdb
+c:\users\ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmBrandList.resources
+c:\users\ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmBrand.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmCategory.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmCategoryList.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\MetroFramework.dll
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmProduct.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmProductList.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\MetroFramework.Design.dll
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmStockIn.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmSearchProductStockin.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmPOS.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmQty.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmLookUp.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmBookList.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmBook.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmDiscount.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmSettle.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmReceipt.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\RdlCompile.cache
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\RdlCompile.compiled
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmSoldItems.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmReportSold.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmUserAccount.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmSecurity.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmCancelDetails.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmVoid.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmRecords.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmInventoryReport.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmChangePassword.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmStore.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\Tulpep.NotificationWindow.dll
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmDashboard.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmVendor.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmVendorList.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmAdjustment.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmChart.resources
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\projectpurchasingsystem.exe.manifest
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\projectpurchasingsystem.application
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.exe.manifest
+C:\Users\Ccina\documents\visual studio 2015\Projects\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.application
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\projectpurchasingsystem.exe.config
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.exe
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.pdb
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\projectpurchasingsystem.exe.manifest
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\projectpurchasingsystem.application
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\projectpurchasingsystem.exe
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\projectpurchasingsystem.pdb
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\MetroFramework.Design.dll
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\MetroFramework.dll
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\bin\Debug\Tulpep.NotificationWindow.dll
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.csprojResolveAssemblyReference.cache
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.Form1.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmAdjustment.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmBookList.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmBook.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmBrand.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmBrandList.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmCancelDetails.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmCategory.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmCategoryList.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmChangePassword.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmChart.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmDashboard.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmDiscount.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmInventoryReport.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmLookUp.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmPOS.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmProduct.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmProductList.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmQty.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmReceipt.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmRecords.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmReportSold.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmSearchProductStockin.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmSecurity.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmSettle.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmSoldItems.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmStockIn.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmStore.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmUserAccount.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmVendor.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmVendorList.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.frmVoid.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.Properties.Resources.resources
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.csproj.GenerateResource.Cache
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\RdlCompile.cache
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\RdlCompile.compiled
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.exe.manifest
+C:\Users\Admin\Downloads\POS_SYSTEM\projectpurchasingsystem\projectpurchasingsystem\obj\Debug\projectpurchasingsystem.application
